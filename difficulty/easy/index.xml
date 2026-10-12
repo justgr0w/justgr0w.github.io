@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Easy on 0xjustgr0w</title><link>https://justgr0w.github.io/difficulty/easy/</link><description>Recent content in Easy on 0xjustgr0w</description><generator>Hugo -- gohugo.io</generator><language>es-ES</language><copyright>© 2026 David León</copyright><lastBuildDate>Wed, 16 Sep 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://justgr0w.github.io/difficulty/easy/index.xml" rel="self" type="application/rss+xml"/><item><title>Management</title><link>https://justgr0w.github.io/writeups/management/</link><pubDate>Wed, 16 Sep 2026 00:00:00 +0000</pubDate><guid>https://justgr0w.github.io/writeups/management/</guid><description>Writeup bloqueado. La maquina sigue activa en Hack The Box.</description></item><item><title>NeoVault</title><link>https://justgr0w.github.io/writeups/neovault/</link><pubDate>Fri, 11 Sep 2026 00:00:00 +0000</pubDate><guid>https://justgr0w.github.io/writeups/neovault/</guid><description>NoSQL Injection en la consulta de usuario del formulario de transferencia: el parámetro username acepta un operador que devuelve el primer documento de la colección. Un endpoint v1 olvidado permite descargar las transacciones de cualquier usuario.</description></item><item><title>Criticalops</title><link>https://justgr0w.github.io/writeups/criticalops/</link><pubDate>Wed, 09 Sep 2026 00:00:00 +0000</pubDate><guid>https://justgr0w.github.io/writeups/criticalops/</guid><description>El login devuelve el rol del usuario dentro de la propia respuesta. Cambiar role a admin en la petición de autenticación concede acceso al panel de administración.</description></item><item><title>MonitorsFour</title><link>https://justgr0w.github.io/writeups/monitorsfour/</link><pubDate>Wed, 09 Sep 2026 00:00:00 +0000</pubDate><guid>https://justgr0w.github.io/writeups/monitorsfour/</guid><description>&lt;h1 class="relative group"&gt;MonitorsFour â€” Intrusion Completa
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Easy on 0xjustgr0w</title><link>https://justgr0w.github.io/difficulty/easy/</link><description>Recent content in Easy on 0xjustgr0w</description><generator>Hugo -- gohugo.io</generator><language>es-ES</language><copyright>© 2026 David León</copyright><lastBuildDate>Mon, 12 Oct 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://justgr0w.github.io/difficulty/easy/index.xml" rel="self" type="application/rss+xml"/><item><title>Touch</title><link>https://justgr0w.github.io/writeups/touch/</link><pubDate>Mon, 12 Oct 2026 00:00:00 +0000</pubDate><guid>https://justgr0w.github.io/writeups/touch/</guid><description>Writeup bloqueado. La maquina sigue activa en Hack The Box.</description></item><item><title>Management</title><link>https://justgr0w.github.io/writeups/management/</link><pubDate>Wed, 16 Sep 2026 00:00:00 +0000</pubDate><guid>https://justgr0w.github.io/writeups/management/</guid><description>Writeup bloqueado. La maquina sigue activa en Hack The Box.</description></item><item><title>NeoVault</title><link>https://justgr0w.github.io/writeups/neovault/</link><pubDate>Fri, 11 Sep 2026 00:00:00 +0000</pubDate><guid>https://justgr0w.github.io/writeups/neovault/</guid><description>NoSQL Injection en la consulta de usuario del formulario de transferencia: el parámetro username acepta un operador que devuelve el primer documento de la colección. Un endpoint v1 olvidado permite descargar las transacciones de cualquier usuario.</description></item><item><title>Criticalops</title><link>https://justgr0w.github.io/writeups/criticalops/</link><pubDate>Wed, 09 Sep 2026 00:00:00 +0000</pubDate><guid>https://justgr0w.github.io/writeups/criticalops/</guid><description>El login devuelve el rol del usuario dentro de la propia respuesta. Cambiar role a admin en la petición de autenticación concede acceso al panel de administración.</description></item><item><title>MonitorsFour</title><link>https://justgr0w.github.io/writeups/monitorsfour/</link><pubDate>Wed, 09 Sep 2026 00:00:00 +0000</pubDate><guid>https://justgr0w.github.io/writeups/monitorsfour/</guid><description>&lt;h1 class="relative group"&gt;MonitorsFour â€” Intrusion Completa
 &lt;div id="monitorsfour-â-intrusion-completa" class="anchor"&gt;&lt;/div&gt;
 &lt;span
 class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none"&gt;
@@ -53,10 +53,10 @@ class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-
 &lt;span class="writeup-badge writeup-badge--easy" title="Dificultad"&gt;easy&lt;/span&gt;
 &lt;span class="writeup-badge writeup-badge--os" title="Sistema operativo"&gt;Linux&lt;/span&gt;
 &lt;/div&gt;
-&lt;div id="hahahugoshortcode43s0hbhb" class="anchor"&gt;&lt;/div&gt;
+&lt;div id="hahahugoshortcode48s0hbhb" class="anchor"&gt;&lt;/div&gt;
 &lt;span
 class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none"&gt;
-&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700 !no-underline" href="#hahahugoshortcode43s0hbhb" aria-label="Ancla"&gt;#&lt;/a&gt;
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700 !no-underline" href="#hahahugoshortcode48s0hbhb" aria-label="Ancla"&gt;#&lt;/a&gt;
 &lt;/span&gt;
 &lt;/h2&gt;
 &lt;h2 class="relative group"&gt;machine: WingData
@@ -134,10 +134,10 @@ class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-
 &lt;span class="writeup-badge writeup-badge--easy" title="Dificultad"&gt;easy&lt;/span&gt;
 &lt;span class="writeup-badge writeup-badge--os" title="Sistema operativo"&gt;Linux&lt;/span&gt;
 &lt;/div&gt;
-&lt;div id="hahahugoshortcode44s0hbhb" class="anchor"&gt;&lt;/div&gt;
+&lt;div id="hahahugoshortcode32s0hbhb" class="anchor"&gt;&lt;/div&gt;
 &lt;span
 class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none"&gt;
-&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700 !no-underline" href="#hahahugoshortcode44s0hbhb" aria-label="Ancla"&gt;#&lt;/a&gt;
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700 !no-underline" href="#hahahugoshortcode32s0hbhb" aria-label="Ancla"&gt;#&lt;/a&gt;
 &lt;/span&gt;
 &lt;/h2&gt;
 &lt;h2 class="relative group"&gt;title: &amp;ldquo;HackTheBox: Orion Writeup&amp;rdquo;
@@ -230,10 +230,10 @@ class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-
 &lt;span class="writeup-badge writeup-badge--easy" title="Dificultad"&gt;easy&lt;/span&gt;
 &lt;span class="writeup-badge writeup-badge--os" title="Sistema operativo"&gt;Windows&lt;/span&gt;
 &lt;/div&gt;
-&lt;div id="hahahugoshortcode40s0hbhb" class="anchor"&gt;&lt;/div&gt;
+&lt;div id="hahahugoshortcode44s0hbhb" class="anchor"&gt;&lt;/div&gt;
 &lt;span
 class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none"&gt;
-&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700 !no-underline" href="#hahahugoshortcode40s0hbhb" aria-label="Ancla"&gt;#&lt;/a&gt;
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700 !no-underline" href="#hahahugoshortcode44s0hbhb" aria-label="Ancla"&gt;#&lt;/a&gt;
 &lt;/span&gt;
 &lt;/h2&gt;
 &lt;p&gt;title: Offensive Security CTF Report
