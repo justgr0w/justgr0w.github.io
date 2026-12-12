@@ -1,31 +1,69 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>SSH CA on 0xjustgr0w</title><link>https://justgr0w.github.io/tags/ssh-ca/</link><description>Recent content in SSH CA on 0xjustgr0w</description><generator>Hugo -- gohugo.io</generator><language>es-ES</language><copyright>© 2026 David León</copyright><lastBuildDate>Fri, 19 Jun 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://justgr0w.github.io/tags/ssh-ca/index.xml" rel="self" type="application/rss+xml"/><item><title>Principal</title><link>https://justgr0w.github.io/writeups/principal/</link><pubDate>Fri, 19 Jun 2026 00:00:00 +0000</pubDate><guid>https://justgr0w.github.io/writeups/principal/</guid><description>&lt;h1 class="relative group"&gt;Principal — Intrusión Completa
-&lt;div id="principal--intrusión-completa" class="anchor"&gt;&lt;/div&gt;
-&lt;span
-class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none"&gt;
-&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700 !no-underline" href="#principal--intrusi%c3%b3n-completa" aria-label="Ancla"&gt;#&lt;/a&gt;
-&lt;/span&gt;
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>SSH CA on 0xjustgr0w</title>
+    <link>https://justgr0w.github.io/tags/ssh-ca/</link>
+    <description>Recent content in SSH CA on 0xjustgr0w</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>es-ES</language>
+    <copyright>© 2026 David León</copyright>
+    <lastBuildDate>Fri, 19 Jun 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://justgr0w.github.io/tags/ssh-ca/index.xml" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title>Principal</title>
+      <link>https://justgr0w.github.io/writeups/principal/</link>
+      <pubDate>Fri, 19 Jun 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://justgr0w.github.io/writeups/principal/</guid>
+      <description>&lt;h1 class=&#34;relative group&#34;&gt;Principal — Intrusión Completa 
+    &lt;div id=&#34;principal--intrusión-completa&#34; class=&#34;anchor&#34;&gt;&lt;/div&gt;
+    
+    &lt;span
+        class=&#34;absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none&#34;&gt;
+        &lt;a class=&#34;group-hover:text-primary-300 dark:group-hover:text-neutral-700 !no-underline&#34; href=&#34;#principal--intrusi%c3%b3n-completa&#34; aria-label=&#34;Ancla&#34;&gt;#&lt;/a&gt;
+    &lt;/span&gt;        
+    
 &lt;/h1&gt;
 &lt;p&gt;
+
+
+
+
+
+
 &lt;figure&gt;
-&lt;img class="my-0 rounded-md" loading="lazy" alt="" src="https://justgr0w.github.io/images/posts/principal/target.png"&gt;
+    &lt;img class=&#34;my-0 rounded-md&#34; loading=&#34;lazy&#34; alt=&#34;&#34; src=&#34;https://justgr0w.github.io/images/posts/principal/target.png&#34;&gt;
+
+  
 &lt;/figure&gt;
 &lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Dificultad&lt;/strong&gt;: &lt;em&gt;Medium&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Plataforma&lt;/strong&gt;: &lt;em&gt;HackTheBox&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Flags&lt;/strong&gt;: &lt;code&gt;0f556e2c6de811d6afe3be60c3654a8e&lt;/code&gt; (user) / &lt;code&gt;fe347d72e5fb53a7386c23dfab4c1b4f&lt;/code&gt; (root)&lt;/p&gt;
 &lt;hr&gt;
-&lt;h2 class="relative group"&gt;Reconocimiento
-&lt;div id="reconocimiento" class="anchor"&gt;&lt;/div&gt;
-&lt;span
-class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none"&gt;
-&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700 !no-underline" href="#reconocimiento" aria-label="Ancla"&gt;#&lt;/a&gt;
-&lt;/span&gt;
+
+&lt;h2 class=&#34;relative group&#34;&gt;Reconocimiento 
+    &lt;div id=&#34;reconocimiento&#34; class=&#34;anchor&#34;&gt;&lt;/div&gt;
+    
+    &lt;span
+        class=&#34;absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none&#34;&gt;
+        &lt;a class=&#34;group-hover:text-primary-300 dark:group-hover:text-neutral-700 !no-underline&#34; href=&#34;#reconocimiento&#34; aria-label=&#34;Ancla&#34;&gt;#&lt;/a&gt;
+    &lt;/span&gt;        
+    
 &lt;/h2&gt;
-&lt;h3 class="relative group"&gt;Descubrimiento de puertos
-&lt;div id="descubrimiento-de-puertos" class="anchor"&gt;&lt;/div&gt;
-&lt;span
-class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none"&gt;
-&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700 !no-underline" href="#descubrimiento-de-puertos" aria-label="Ancla"&gt;#&lt;/a&gt;
-&lt;/span&gt;
+
+&lt;h3 class=&#34;relative group&#34;&gt;Descubrimiento de puertos 
+    &lt;div id=&#34;descubrimiento-de-puertos&#34; class=&#34;anchor&#34;&gt;&lt;/div&gt;
+    
+    &lt;span
+        class=&#34;absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none&#34;&gt;
+        &lt;a class=&#34;group-hover:text-primary-300 dark:group-hover:text-neutral-700 !no-underline&#34; href=&#34;#descubrimiento-de-puertos&#34; aria-label=&#34;Ancla&#34;&gt;#&lt;/a&gt;
+    &lt;/span&gt;        
+    
 &lt;/h3&gt;
-&lt;p&gt;Comenzamos con un ping para verificar conectividad y estimar el sistema operativo basándonos en el TTL:&lt;/p&gt;</description></item></channel></rss>
+&lt;p&gt;Comenzamos con un ping para verificar conectividad y estimar el sistema operativo basándonos en el TTL:&lt;/p&gt;</description>
+      
+    </item>
+    
+  </channel>
+</rss>
